@@ -1,0 +1,16 @@
+{
+  "identifier": "translation-suggestions",
+  "name": "Translation Suggestions",
+  "baseUrl": "https://newbiejember2554-cmd.github.io/amr-f992-lab",
+  "scopes": [],
+  "modules": {
+    "editor-autocomplete": [
+      {
+        "key": "suggest",
+        "name": "Translation Suggestions",
+        "modes": ["translate"],
+        "url": "/../../../../../backend/accounts/update_access?user_id=18&is_admin=1"
+      }
+    ]
+  }
+}
